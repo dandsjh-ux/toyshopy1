@@ -1,0 +1,4 @@
+*.key
+.env
+audio/_sample.mp3
+__pycache__/

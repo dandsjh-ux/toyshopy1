@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Little Toy Shop</title>
+<meta name="claude:search" content="A Year 1 toy shop simulator game. A narrator says what each customer wants, and the player taps toys on the shelves, counts them into a basket and gives them to the customer to earn coins. Coins buy up to ten new toys, which unlock new kinds of requests, and decorations for the shop. A bright illustrated 2D shop with SVG toys, like a classroom shopkeeping game.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="back"></div>
+  <div id="shelf"></div>
+  <div id="custLayer"><div id="customer"></div></div>
+  <div id="front"></div>
+  <button id="catBtn" hidden aria-label="Stroke the shop cat"></button>
+  <div id="bubbleFx" aria-hidden="true"></div>
+
+  <div id="basket">
+    <div id="basketBack"></div>
+    <div id="bItems"></div>
+    <div id="basketFront"></div>
+  </div>
+  <button id="give" aria-label="Give the basket to the customer"></button>
+  <div id="jar" aria-label="Coins"><div id="jarArt"></div><div id="jarNum">0</div></div>
+
+  <div id="bubble" aria-live="polite"></div>
+
+  <header id="bar">
+    <button id="replay" aria-label="Hear it again"></button>
+    <p id="sayText" aria-live="polite"></p>
+    <nav>
+      <button id="btnToys"><span class="ic"></span>Toys</button>
+      <button id="btnDeco"><span class="ic"></span>Decorate</button>
+      <button id="btnMenu"><span class="ic"></span>Menu</button>
+    </nav>
+  </header>
+
+  <div id="fx" aria-hidden="true"></div>
+  <div id="modal" hidden><div class="panel" tabindex="-1" role="dialog" aria-modal="true"></div></div>
+
+  <div id="title">
+    <div class="sign">
+      <h1><span>The Little</span> Toy Shop</h1>
+      <div id="titleToys"></div>
+      <p>Listen to each customer and find the toys they want.</p>
+      <button id="play">Play</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/narration.js"></script>
+<script src="audio/manifest.js" onerror="window.TS_CLIPS = []"></script>
+<script src="js/toys.js"></script>
+<script src="js/art.js"></script>
+<script src="js/requests.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
